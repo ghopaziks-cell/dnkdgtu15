@@ -1,0 +1,15 @@
+.wer{
+    height: 250px;
+    width: 18%;
+    text-align: center;
+}
+
+.wer img{
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
